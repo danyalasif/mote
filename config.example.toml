@@ -1,0 +1,8 @@
+# Copy to config.toml. Mote reads that file from the current directory.
+# MOTE_IP, MOTE_MAC, MOTE_TOKEN, MOTE_POLL_SECONDS, and MOTE_PORT override it.
+# mac lets Mote find the purifier when its address changes. ip is optional then.
+mac = "12:34:56:78:9A:BC"
+ip = "192.168.1.50"
+token = "0123456789abcdef0123456789abcdef"
+poll_seconds = 60
+port = 8080

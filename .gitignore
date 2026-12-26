@@ -1,0 +1,8 @@
+config.toml
+mote.db
+mote.db-wal
+mote.db-shm
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
