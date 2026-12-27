@@ -15,6 +15,10 @@ Every poll it saves:
 
 The page shows the latest reading plus charts for 24 hours, 7 days, and 30 days.
 
+## Download
+
+Get the latest source from [Releases](https://github.com/danyalasif/mote/releases). Extract it, then follow the setup steps below.
+
 ## Requirements
 
 - Python 3.11 or newer
